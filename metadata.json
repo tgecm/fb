@@ -1,0 +1,5 @@
+{
+  "name": "Facebook Page Dashboard",
+  "description": "Professional Facebook Page management workspace for publishing posts, inspecting Graph API permissions, managing Messenger conversations, and configuring AI agent prompts.",
+  "requestFramePermissions": []
+}
